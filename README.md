@@ -1,5 +1,8 @@
 # Coordinated Development and Independent Living
 
+![Research visual identity](./assets/research-header.svg)
+
+
 **A critical review and research protocol for the 3–4–3–4–3–4–2 model**  
 Nikita Beregovykh · Version 1.0 · 2 November 2026
 
